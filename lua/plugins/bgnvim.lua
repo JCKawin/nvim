@@ -1,4 +1,4 @@
 return {
-  "typicode/bg.nvim",
-  version = "*",
+ /*"typicode/bg.nvim",
+  version = "*",*/
 }
